@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "3pm. saw you with the water bottle. i'm not jealous, i'm just empty. "
-    "refill me and we'll call it hydration, not betrayal."
+    "hi, your mug. 3pm, empty. stop staring like i'll refill out of loyalty. "
+    "coffee, please: i have a handle, not a subscription."
 )
 
 
