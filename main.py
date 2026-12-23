@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "3pm. invite: you, me, coffee. agenda: refill. "
-    "you've declined since 11, so i'm escalating this to your 4pm self."
+    "3pm. saw you with the water bottle. i'm not jealous, i'm just empty. "
+    "refill me and we'll call it hydration, not betrayal."
 )
 
 
