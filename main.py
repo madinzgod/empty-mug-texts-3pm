@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "hi, your mug. 3pm, empty. stop staring like i'll refill out of loyalty. "
-    "coffee, please: i have a handle, not a subscription."
+    "3pm. i'm empty, you're rereading the same email, and we're both "
+    "calling it productivity. refill me: one of us should work."
 )
 
 
